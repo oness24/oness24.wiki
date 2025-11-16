@@ -124,7 +124,7 @@ Explore minha pesquisa e projetos na interseção de Inteligência Artificial e 
 
 ### 🌟 Featured Project: AdversarialShield
 
-#### 🛡️ [[AdversarialShield - Multimodal AI Security Platform](https://claude.ai/chat/AdversarialShield-Project)](AdversarialShield-Project)
+#### 🛡️ [[AdversarialShield - Multimodal AI Security Platform](https://github.com/oness24/adversarial-shield)](AdversarialShield-Project)
 **Status:** 🔥 Active Development | **Priority:** Critical Threat 2025
 
 Intelligent security testing and guardrails platform for multimodal AI systems. Addresses one of 2025's most critical emerging threats: vulnerabilities in AI applications processing text, images, audio, and code simultaneously.
@@ -138,13 +138,13 @@ Intelligent security testing and guardrails platform for multimodal AI systems. 
 
 **Impact:** Protecting enterprise AI systems from emerging multimodal threats
 
-[**[→ View Full Project Details](https://claude.ai/chat/AdversarialShield-Project)**](AdversarialShield-Project)
+[**[→ View Full Project Details](https://github.com/oness24/adversarial-shield)**](AdversarialShield-Project)
 
 ---
 
 ### Other AI Security Projects
 
-#### 🤖 [[AI-Powered Threat Detection System](https://claude.ai/chat/AI-Security-Research)](AI-Security-Research)
+#### 🤖 [[AI-Powered Threat Detection System](https://github.com/oness24/AI-powered-SOC-analyst-platform.git)](AI-Security-Research)
 Machine learning-based anomaly detection para security logs usando Isolation Forest algorithm.
 
 **Highlights:**
@@ -153,7 +153,7 @@ Machine learning-based anomaly detection para security logs usando Isolation For
 - Geração automática de alertas de segurança
 - Taxa de detecção: 85%+ em testes
 
-#### 🔐 [[Adversarial ML Security Testing](https://claude.ai/chat/AI-Security-Research)](AI-Security-Research)
+#### 🔐 [[Adversarial ML Security Testing](https://github.com/oness24/adversarial-shield)](AI-Security-Research)
 Framework para testar robustez de modelos ML contra ataques adversariais.
 
 **Highlights:**
@@ -175,10 +175,9 @@ Sistema que utiliza machine learning para priorizar vulnerabilidades baseado em 
 
 ### Core Pages
 - 🏠 **[[Home](https://claude.ai/chat/Home)](Home)** - You are here
-- 🤖 **[[AI Security Research](https://claude.ai/chat/AI-Security-Research)](AI-Security-Research)** - AI/ML security projects
-- 🔐 **[[Penetration Testing Projects](https://claude.ai/chat/Penetration-Testing-Projects)](Penetration-Testing-Projects)** - Pentest tools & methodologies
-- 🛡️ **[[SOC & Defense Operations](https://claude.ai/chat/SOC-Defense-Operations)](SOC-Defense-Operations)** - Defensive security projects
-- 📖 **[[Learning Resources](https://claude.ai/chat/Learning-Resources)](Learning-Resources)** - Guides, cheatsheets, tutorials
+- 🤖 **[[AI Security Research](https://github.com/oness24/Multimodal-AI-Guardrails-Security-Platform)](AI-Security-Research)** - AI/ML security projects
+- 🔐 **[[Penetration Testing Projects](https://gist.github.com/oness24/5e4d39bfce391094cc2c4d371af7c4fc)](Penetration-Testing-Projects)** - Pentest tools & methodologies
+- 🛡️ **[[SOC & Defense Operations](https://github.com/oness24/AI-powered-SOC-analyst-platform)](SOC-Defense-Operations)** - Defensive security projects
 - 📝 **[[Blog & Articles](https://claude.ai/chat/Blog-Articles)](Blog-Articles)** - Technical writeups
 
 ### Quick Links
