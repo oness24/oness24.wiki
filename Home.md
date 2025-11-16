@@ -174,7 +174,7 @@ Sistema que utiliza machine learning para priorizar vulnerabilidades baseado em 
 ## 📚 Wiki Navigation
 
 ### Core Pages
-- 🏠 **[[Home](https://claude.ai/chat/Home)](Home)** - You are here
+- 🏠 **[[Home](https://github.com/oness24)](Home)** - You are here
 - 🤖 **[[AI Security Research](https://github.com/oness24/Multimodal-AI-Guardrails-Security-Platform)](AI-Security-Research)** - AI/ML security projects
 - 🔐 **[[Penetration Testing Projects](https://gist.github.com/oness24/5e4d39bfce391094cc2c4d371af7c4fc)](Penetration-Testing-Projects)** - Pentest tools & methodologies
 - 🛡️ **[[SOC & Defense Operations](https://github.com/oness24/AI-powered-SOC-analyst-platform)](SOC-Defense-Operations)** - Defensive security projects
