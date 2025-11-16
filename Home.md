@@ -161,7 +161,7 @@ Framework para testar robustez de modelos ML contra ataques adversariais.
 - Model hardening techniques
 - Adversarial training pipeline
 
-#### 📊 [[ML-Based Vulnerability Prioritization](https://claude.ai/chat/AI-Security-Research)](AI-Security-Research)
+#### 📊 [[ML-Based Vulnerability Prioritization](https://github.com/oness24/AI-powered-SOC-analyst-platform)](AI-Security-Research)
 Sistema que utiliza machine learning para priorizar vulnerabilidades baseado em contexto real.
 
 **Highlights:**
@@ -178,7 +178,6 @@ Sistema que utiliza machine learning para priorizar vulnerabilidades baseado em 
 - 🤖 **[[AI Security Research](https://github.com/oness24/Multimodal-AI-Guardrails-Security-Platform)](AI-Security-Research)** - AI/ML security projects
 - 🔐 **[[Penetration Testing Projects](https://gist.github.com/oness24/5e4d39bfce391094cc2c4d371af7c4fc)](Penetration-Testing-Projects)** - Pentest tools & methodologies
 - 🛡️ **[[SOC & Defense Operations](https://github.com/oness24/AI-powered-SOC-analyst-platform)](SOC-Defense-Operations)** - Defensive security projects
-- 📝 **[[Blog & Articles](https://claude.ai/chat/Blog-Articles)](Blog-Articles)** - Technical writeups
 
 ### Quick Links
 - 📧 **Email:** onessbyron@gmail.com
